@@ -1,5 +1,5 @@
 /* ============================================================
-   张韶涵专辑挑战 — 主题样式
+   李健专辑挑战 — 主题样式
    ============================================================ */
 
 /* ---------- CSS Variables ---------- */
@@ -52,7 +52,7 @@ body {
   z-index: 0;
   width: 100%;
   height: 320px;
-  background-image: url('images/张韶涵背景图.webp');
+  background-image: url('images/李健背景图.jpg');
   background-size: cover;
   background-position: center 30%;
   background-repeat: no-repeat;

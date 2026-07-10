@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>假如你也听张韶涵·张韶涵专辑大挑战</title>
+  <title>假如你也听李健·李健专辑大挑战</title>
   <script src="https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js"></script>
   <link rel="stylesheet" href="stylesheet.css">
 </head>
@@ -12,7 +12,7 @@
   <!-- ========== 顶部背景图区域 ========== -->
   <header class="top-banner">
     <div class="banner-overlay"></div>
-    <h1 class="banner-title">假如你也听张韶涵·张韶涵专辑大挑战</h1>
+    <h1 class="banner-title">假如你也听李健·李健专辑大挑战</h1>
   </header>
 
   <!-- ========== 主容器 ========== -->
@@ -21,8 +21,8 @@
     <!-- 开始界面 -->
     <section id="start-screen" class="section-card start-screen">
       <div class="start-icon">🎵</div>
-      <h2>欢迎来到张韶涵专辑挑战</h2>
-      <p class="start-desc">测试你对张韶涵专辑的了解程度！</p>
+      <h2>欢迎来到李健专辑挑战</h2>
+      <p class="start-desc">测试你对李健专辑的了解程度！</p>
       <button id="start-btn" class="btn-primary">开始挑战</button>
     </section>
 
@@ -30,9 +30,7 @@
     <section id="quiz-screen" class="section-card quiz-screen" style="display:none;">
       <!-- 套数导航栏 -->
       <nav class="difficulty-nav" id="difficulty-nav">
-        <button class="difficulty-btn active" data-difficulty="set1" data-file="张韶涵（第一套）.xlsx">第一套</button>
-        <button class="difficulty-btn" data-difficulty="set2" data-file="张韶涵（第二套）.xlsx">第二套</button>
-        <button class="difficulty-btn" data-difficulty="set3" data-file="张韶涵（第三套）.xlsx">第三套</button>
+        <button class="difficulty-btn active" data-difficulty="set1" data-file="李健资料.xlsx">李健专辑</button>
       </nav>
       <div class="quiz-header">
         <span class="quiz-progress" id="progress-text">第 1 / 10 题</span>
@@ -116,9 +114,7 @@
 
     // 套数名称映射
     const difficultyLabels = {
-      set1: '第一套',
-      set2: '第二套',
-      set3: '第三套'
+      set1: '李健专辑'
     };
 
     // ==================== DOM 元素 ====================
@@ -160,21 +156,21 @@
       } catch (err) {
         console.error('加载数据失败:', err);
         questions = [
-          { question: "《隐形的翅膀》收录在哪张专辑？", answer: "《潘朵拉》" },
-          { question: "《欧若拉》收录在哪张专辑？", answer: "《欧若拉》" },
-          { question: "《淋雨一直走》收录在哪张专辑？", answer: "《有形的翅膀》" },
-          { question: "《亲爱的 那不是爱情》收录在哪张专辑？", answer: "《Ang 5.0》" },
-          { question: "《梦里花》收录在哪张专辑？", answer: "《梦里花》" },
-          { question: "张韶涵的第一张专辑叫什么？", answer: "《Over The Rainbow》" },
-          { question: "《遗失的美好》收录在哪张专辑？", answer: "《Over The Rainbow》" },
-          { question: "《寓言》收录在哪张专辑？", answer: "《Over The Rainbow》" },
-          { question: "《快乐崇拜》是谁和潘玮柏合唱的？", answer: "张韶涵" },
-          { question: "《不想懂得》收录在哪张专辑？", answer: "《Ang 5.0》" },
-          { question: "《手心的太阳》收录在哪张专辑？", answer: "《欧若拉》" },
-          { question: "《香水百合》收录在哪张专辑？", answer: "《潘朵拉》" },
-          { question: "《C大调》收录在哪张专辑？", answer: "《梦里花》" },
-          { question: "《看得最远的地方》收录在哪张专辑？", answer: "《第5季》" },
-          { question: "《白白的》收录在哪张专辑？", answer: "《第5季》" }
+          { question: "《贝加尔湖畔》收录在哪张专辑？", answer: "《依然》" },
+          { question: "《传奇》收录在哪张专辑？", answer: "《似水流年》" },
+          { question: "《风吹麦浪》收录在哪张专辑？", answer: "《为你而来》" },
+          { question: "《假如爱有天意》收录在哪张专辑？", answer: "《李健》" },
+          { question: "《异乡人》收录在哪张专辑？", answer: "《为你而来》" },
+          { question: "李健的第一张专辑叫什么？", answer: "《似水流年》" },
+          { question: "《向往》收录在哪张专辑？", answer: "《为你而来》" },
+          { question: "《一往情深的恋人》收录在哪张专辑？", answer: "《音乐傲骨》" },
+          { question: "《心升明月》收录在哪张专辑？", answer: "《依然》" },
+          { question: "《美若黎明》收录在哪张专辑？", answer: "《李健》" },
+          { question: "《故乡山川》收录在哪张专辑？", answer: "《音乐傲骨》" },
+          { question: "《抚仙湖》收录在哪张专辑？", answer: "《想念你》" },
+          { question: "《水流众生》收录在哪张专辑？", answer: "《拾光》" },
+          { question: "《深海之寻》收录在哪张专辑？", answer: "《李健》" },
+          { question: "《绽放》收录在哪张专辑？", answer: "《似水流年》" }
         ];
         return true;
       }
@@ -282,28 +278,28 @@
       if (ratio === 1) {
         icon = '🏆';
         title = '完美通关！';
-        level = '级别：骨灰级涵迷';
-        comment = '你简直是张韶涵的百科全书！每张专辑都了如指掌，涵迷之王非你莫属！🎉';
+        level = '级别：骨灰级听友';
+        comment = '你简直是李健的百科全书！每张专辑都了如指掌，听友之王非你莫属！🎉';
       } else if (ratio >= 0.8) {
         icon = '🌟';
         title = '非常棒！';
-        level = '级别：资深涵迷';
-        comment = '你对张韶涵的专辑非常熟悉，只差一点点就完美了！继续加油~';
+        level = '级别：资深听友';
+        comment = '你对李健的专辑非常熟悉，只差一点点就完美了！继续加油~';
       } else if (ratio >= 0.6) {
         icon = '👍';
         title = '还不错！';
-        level = '级别：忠实涵迷';
-        comment = '你对张韶涵的歌曲有一定了解，多听听她的专辑会更熟悉哦！';
+        level = '级别：忠实听友';
+        comment = '你对李健的歌曲有一定了解，多听听他的专辑会更熟悉哦！';
       } else if (ratio >= 0.4) {
         icon = '📖';
         title = '还需努力';
-        level = '级别：初级涵迷';
-        comment = '看来你需要多补补课啦！张韶涵还有很多好歌等着你去发现~';
+        level = '级别：初级听友';
+        comment = '看来你需要多补补课啦！李健还有很多好歌等着你去发现~';
       } else {
         icon = '🎧';
         title = '继续加油';
-        level = '级别：新入坑涵迷';
-        comment = '欢迎来到张韶涵的音乐世界！快去听听她的经典专辑吧，下次一定能答对更多！';
+        level = '级别：新入坑听友';
+        comment = '欢迎来到李健的音乐世界！快去听听他的经典专辑吧，下次一定能答对更多！';
       }
 
       document.getElementById('result-icon').textContent = icon;
@@ -313,7 +309,7 @@
       document.getElementById('result-comment').textContent = comment;
 
       // 生成分享文案
-      const shareText = `我在假如你也听张韶涵·张韶涵专辑大挑战中${currentDifficultyLabel}中答对了${correctCount}题。你也来试试吧！https://mengqiu07.github.io/syz-Album/`;
+      const shareText = `我在假如你也听李健·李健专辑大挑战中答对了${correctCount}题。你也来试试吧！https://mengqiu07.github.io/lj-Album/`;
       document.getElementById('share-text').textContent = shareText;
 
       resultOverlay.style.display = 'flex';
@@ -411,7 +407,7 @@
 
     // ==================== 初始化 ====================
     (async function init() {
-      await loadData('张韶涵（第一套）.xlsx');
+      await loadData('李健资料.xlsx');
       // 数据加载完成后启用开始按钮
       startBtn.disabled = false;
       startBtn.textContent = '开始挑战';
